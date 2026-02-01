@@ -1,1 +1,84 @@
-<h1>Welcome to streamhezu's blog</h1>
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>streamhezu's GitHub Pages</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.2.0/github-markdown-light.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f6f8fa;
+            color: #24292f;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .markdown-body {
+            box-sizing: border-box;
+            min-width: 200px;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 45px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        @media (max-width: 767px) {
+            .markdown-body {
+                padding: 15px;
+            }
+        }
+        .page-footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e1e4e8;
+            color: #6a737d;
+            font-size: 0.9em;
+        }
+        #readme-content {
+            min-height: 300px;
+        }
+    </style>
+</head>
+<body>
+    <div class="markdown-body">
+        <div id="readme-content">
+            <!-- README内容将通过JavaScript动态加载到这里 -->
+            <p style="text-align: center;">正在加载内容...</p>
+        </div>
+        
+        <div class="page-footer">
+            <p>Hosted on <a href="https://pages.github.com" target="_blank">GitHub Pages</a> • 
+               Repository: <a href="https://github.com/streamhezu/streamhezu.github.io" target="_blank">streamhezu/streamhezu.github.io</a></p>
+            <p>Page loaded at: <span id="load-time"></span></p>
+        </div>
+    </div>
+
+    <script>
+        // 动态加载 README.md 内容
+        fetch('README.md')
+            .then(response => response.text())
+            .then(markdown => {
+                // 使用简单的Markdown解析（GitHub风格）
+                const html = marked.parse(markdown);
+                document.getElementById('readme-content').innerHTML = html;
+            })
+            .catch(err => {
+                document.getElementById('readme-content').innerHTML = 
+                    '<p style="color: #d73a49;">加载README内容失败，请直接查看<a href="README.md">README.md文件</a>。</p>';
+                console.error('加载README失败:', err);
+            });
+        
+        // 显示页面加载时间
+        document.getElementById('load-time').textContent = new Date().toLocaleString();
+        
+        // 使用 marked.js 库解析Markdown
+        const script = document.createElement('script');
+        script.src = 'https://cdn.jsdelivr.net/npm/marked/marked.min.js';
+        document.head.appendChild(script);
+    </script>
+</body>
+</html>
