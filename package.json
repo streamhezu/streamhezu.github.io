@@ -1,0 +1,11 @@
+{
+  "name": "streamhezu-seo-site",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "marked": "18.0.9"
+  }
+}

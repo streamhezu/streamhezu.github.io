@@ -1,0 +1,110 @@
+import { readFile, writeFile } from 'node:fs/promises';
+import { marked } from 'marked';
+
+const templatePath = new URL('../index.html', import.meta.url);
+const template = await readFile(templatePath, 'utf8');
+const start = '        <!-- GENERATED:README:START -->';
+const end = '        <!-- GENERATED:README:END -->';
+
+if (!template.includes(start) || !template.includes(end)) {
+  throw new Error('index.html is missing generated-content markers');
+}
+
+const slugify = (value) => value
+  .replace(/<[^>]+>/g, '')
+  .toLowerCase()
+  .trim()
+  .replace(/\s+/g, '-')
+  .replace(/[^\p{L}\p{N}\-_]/gu, '');
+
+const pages = [
+  {dir:'coupons', title:'奈飞小铺、银河录像局、环球巴士优惠码与五家平台比价', description:'查询奈飞小铺、银河录像局、环球巴士、星际放映厅和 4K 奈飞历史优惠码，比较首单与续费成本，排查优惠码无效的原因。', url:'https://streamhezu.github.io/coupons/'},
+
+  {dir:'budget', title:'流媒体会员月付还是年付？订阅费用计算器', description:'输入首月、续费、年卡金额和观看月数，比较实付总额，计算从第几个月开始年付划算。', url:'https://streamhezu.github.io/budget/'},
+
+  {
+    dir: '.',
+    title: 'Netflix 合租平台推荐：奈飞拼车、车位价格与 5 家优惠码',
+    description: '2026 Netflix 奈飞合租指南，对比星际放映厅、银河录像局、环球巴士、奈飞小铺和 4K 奈飞的套餐、优惠码与风险。',
+    url: 'https://streamhezu.github.io/',
+  },
+  {
+    dir: 'disney',
+    title: 'Disney+ 合租与迪士尼拼车：账号购买、价格和电视端选购',
+    description: 'Disney+ 合租与账号购买指南，对比四家平台的 NetflixHz 优惠码，并说明地区、Profile、家庭验证和 4K 风险。',
+    url: 'https://streamhezu.github.io/disney/',
+  },
+  {
+    dir: 'max',
+    title: 'HBO Max 合租与 HBO 拼车：会员价格、中文字幕和账号版本',
+    description: 'Max 与 HBO GO 合租指南，对比账号版本、中文字幕、套餐设备及四家平台的 NetflixHz 联盟优惠码。',
+    url: 'https://streamhezu.github.io/max/',
+  },
+  {
+    dir: 'netflix',
+    title: 'Netflix 账号购买与奈飞会员订阅：独享账号、合租车位怎么选',
+    description: 'Netflix 账号购买和会员订阅指南，比较官方注册、独享账号与合租车位，并提供 NetflixHz 平台优惠码。',
+    url: 'https://streamhezu.github.io/netflix/',
+  },
+  {
+    dir: 'spotify',
+    title: 'Spotify 合租与拼车平台：Premium 家庭组、地区和续费',
+    description: 'Spotify Premium 合租与家庭组指南，说明账号地区、地址验证、换组风险及四家平台的 NetflixHz 优惠码。',
+    url: 'https://streamhezu.github.io/spotify/',
+  },
+  {
+    dir: 'youtube',
+    title: 'YouTube Premium 合租与拼车：家庭会员、个人版和续费',
+    description: 'YouTube Premium 合租指南，对比个人会员与家庭组，说明同住验证、换组限制及 NetflixHz 平台优惠码。',
+    url: 'https://streamhezu.github.io/youtube/',
+  },
+];
+
+const renderMarkdown = (markdown) => {
+  const usedIds = new Map();
+  const renderer = new marked.Renderer();
+  renderer.heading = ({ tokens, depth }) => {
+    const text = renderer.parser.parseInline(tokens);
+    const base = slugify(text);
+    const count = usedIds.get(base) ?? 0;
+    usedIds.set(base, count + 1);
+    const id = count ? `${base}-${count}` : base;
+    return `<h${depth} id="${id}">${text}</h${depth}>\n`;
+  };
+  return marked.parse(markdown, { gfm: true, renderer })
+    .replace(/<a href="(https?:\/\/(?:4knaifei\.store|www\.naifeistation\.com|ihezu\.fans|universalbus\.cn|nf\.video)[^"]*)">/g, '<a href="$1" rel="sponsored nofollow">');
+};
+
+const setMetadata = (html, page) => html
+  .replace(/<title>.*?<\/title>/, `<title>${page.title}</title>`)
+  .replace(/<meta name="description" content="[^"]*">/, `<meta name="description" content="${page.description}">`)
+  .replace(/<link rel="canonical" href="[^"]*">/, `<link rel="canonical" href="${page.url}">`)
+  .replace(/<meta property="og:title" content="[^"]*">/, `<meta property="og:title" content="${page.title}">`)
+  .replace(/<meta property="og:description" content="[^"]*">/, `<meta property="og:description" content="${page.description}">`)
+  .replace(/<meta property="og:url" content="[^"]*">/, `<meta property="og:url" content="${page.url}">`)
+  .replace(/<meta name="twitter:title" content="[^"]*">/, `<meta name="twitter:title" content="${page.title}">`)
+  .replace(/<meta name="twitter:description" content="[^"]*">/, `<meta name="twitter:description" content="${page.description}">`)
+  .replace(/"mainEntityOfPage": \{"@type": "WebPage", "@id": "[^"]*"\}/, `"mainEntityOfPage": {"@type": "WebPage", "@id": "${page.url}"}`)
+  .replace(/"headline": "[^"]*"/, `"headline": "${page.title}"`)
+  .replace(/"description": "[^"]*"/, `"description": "${page.description}"`);
+
+for (const page of pages) {
+  const markdownPath = new URL(`../${page.dir === '.' ? '' : `${page.dir}/`}README.md`, import.meta.url);
+  const outputPath = new URL(`../${page.dir === '.' ? '' : `${page.dir}/`}index.html`, import.meta.url);
+  const markdown = await readFile(markdownPath, 'utf8');
+  const rendered = renderMarkdown(markdown);
+  const prefix = page.dir === '.' ? './' : '../';
+  const links = {'':'Streamhezu','netflix/':'奈飞账号','disney/':'Disney+','max/':'HBO Max','spotify/':'Spotify','youtube/':'YouTube','coupons/':'优惠码','budget/':'订阅计算器'};
+  const nav = Object.entries(links).map(([path,label])=>`<a href="${prefix}${path}">${label}</a>`).join('');
+  const output = setMetadata(template, page)
+    .replace(/"datePublished": "[^"]+"/, value=>page.dir==='.'?value:'"datePublished": "2026-12-20"')
+    .replace(/<nav class="guide-nav".*?<\/nav>/g,'')
+    .replace('<article id=', `<nav class="guide-nav" aria-label="选购指南">${nav}</nav><article id=`)
+    .replace(
+    new RegExp(`${start}[\\s\\S]*?${end}`),
+    `${start}\n${rendered}\n${end}`,
+  );
+  await writeFile(outputPath, page.dir==='budget' ? output.replace(/"datePublished": "[^"]+"/, '"datePublished": "2026-12-20"').replace('</body>', '<script src="./calc.js"></script></body>') : output);
+}
+
+console.log(`Rendered ${pages.length} README files into static HTML`);
