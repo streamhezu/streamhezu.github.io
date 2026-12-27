@@ -74,6 +74,7 @@ Netflix 直接订阅按月计费。上文的十二个月成本只是月价不变
 
 ## 其他会员价格与预算
 
+- [已有会员遇到问题？Netflix 同户验证、电视不属于此家庭与临时验证码](../netflix-household/)
 - [Spotify 各区会员价格](../spotify-prices/)
 - [YouTube Premium 各区会员价格](../youtube-prices/)
 - [首月优惠与年付计算器](../budget/)

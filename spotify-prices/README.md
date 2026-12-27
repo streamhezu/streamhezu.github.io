@@ -72,6 +72,7 @@ Platinum 每月 299 卢比，最多三个 Platinum 账号。两份 Standard 合�
 
 ## 其他会员价格与预算
 
+- [已有会员遇到问题？Spotify 家庭组加入失败、地址验证与掉回 Free](../spotify-family-help/)
 - [Netflix 各区会员价格](../netflix-prices/)
 - [YouTube Premium 各区会员价格](../youtube-prices/)
 - [首月优惠与年付计算器](../budget/)

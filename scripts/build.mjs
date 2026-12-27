@@ -18,6 +18,9 @@ const slugify = (value) => value
   .replace(/[^\p{L}\p{N}\-_]/gu, '');
 
 const pages = [
+  {"dir": "netflix-household", "title": "Netflix 同户验证怎么解决？电视不属于此家庭、临时验证码收不到的排查步骤", "description": "在家更新 Netflix 家庭与旅行临时观看分别怎么操作？排查电视、手机和电脑报错、15 分钟验证码过期、请求超限与收不到邮件。", "url": "https://streamhezu.github.io/netflix-household/", "published": "2026-12-27"},
+  {"dir": "spotify-family-help", "title": "Spotify 家庭组加入失败怎么办？邀请失效、地址验证、扫码和掉回 Free 的处理方法", "description": "按邀请失效、住址不匹配、二维码过期与 Premium 变 Free 分步排查 Spotify 家庭组问题，区分七天核验期限和十二个月换组限制。", "url": "https://streamhezu.github.io/spotify-family-help/", "published": "2026-12-27"},
+  {"dir": "youtube-family-help", "title": "YouTube Premium 家庭成员资格暂停怎么办？同住验证、地区不符和已入组无会员", "description": "油管家庭组收到暂停通知、已入组却没有 Premium 怎么办？按成员与管理员身份检查同住验证、付款地区、订阅状态与换组限制。", "url": "https://streamhezu.github.io/youtube-family-help/", "published": "2026-12-27"},
   {"dir": "netflix-prices", "title": "Netflix 各区价格对比：奈飞会员一个月多少钱，标准版和高级版怎么选？", "description": "核对美、英、日、港、台、印度与土耳其的奈飞官方月费，比较含广告、标准、高级和额外成员的费用，附电视端购买步骤。", "url": "https://streamhezu.github.io/netflix-prices/", "published": "2026-12-27", "prices": true},
   {"dir": "spotify-prices", "title": "Spotify 各区价格对比：美区、日区、港区、台区和印度区 Premium 怎么买？", "description": "比较 Spotify 六地 Premium 个人、学生、Duo 与家庭组月费，算清美区拼车成本和印度区年付、试用续费差额。", "url": "https://streamhezu.github.io/spotify-prices/", "published": "2026-12-27", "prices": true},
   {"dir": "youtube-prices", "title": "YouTube Premium 各区价格：网页与 iPhone 订阅、家庭会员和双人方案怎么选？", "description": "对照 YouTube Premium 美日台网页报价与六地 iPhone 内购列价，计算双人和家庭组费用，说明购买、换渠道和续费流程。", "url": "https://streamhezu.github.io/youtube-prices/", "published": "2026-12-27", "prices": true},
@@ -105,7 +108,7 @@ for (const page of pages) {
   const links = {'':'Streamhezu','netflix/':'奈飞账号','disney/':'Disney+','max/':'HBO Max','spotify/':'Spotify','youtube/':'YouTube','coupons/':'优惠码','budget/':'订阅计算器'};
   const nav = Object.entries(links).map(([path,label])=>`<a href="${prefix}${path}">${label}</a>`).join('');
   const modified = '2026-12-27';
-  const output = setMetadata(page.prices ? template.replace(/^[ \t]+$/gm, '') : template, page)
+  const output = setMetadata((page.prices || page.dir.endsWith("-help") || page.dir === "netflix-household") ? template.replace(/^[ \t]+$/gm, '') : template, page)
     .replace(/"dateModified": "[^"]+"/, `"dateModified": "${modified}T00:00:00+08:00"`)
     .replace(/最近更新于 2026年12月\d+日/, '最近更新于 2026年12月'+modified.slice(-2)+'日')
     .replace(/"datePublished": "[^"]+"/, value=>page.dir==='.'?value:`"datePublished": "${page.published ?? '2026-12-20'}"`)

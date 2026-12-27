@@ -186,6 +186,8 @@ Google 账号通常还连接 Gmail、照片、云端硬盘、日历和其他网�
 
 ## YouTube Premium 常见故障排查
 
+[按报错逐步排查：YouTube Premium 家庭资格暂停与地区错误](../youtube-family-help/)
+
 ### 已加入家庭组，却没有 Premium
 
 先在 YouTube 的会员页面确认家庭管理员是否真的订阅了可共享的家庭方案，而不是仅建立了一个普通 Google 家庭组。然后退出并重新登录 YouTube 与 YouTube Music；若网页和应用都没有权益，让管理员检查方案状态和付款。

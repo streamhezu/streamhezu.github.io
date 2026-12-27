@@ -85,6 +85,7 @@
 
 ## 其他会员价格与预算
 
+- [已有会员遇到问题？YouTube Premium 家庭资格暂停与地区错误](../youtube-family-help/)
 - [Netflix 各区会员价格](../netflix-prices/)
 - [Spotify 各区会员价格](../spotify-prices/)
 - [首月优惠与年付计算器](../budget/)

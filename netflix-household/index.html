@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Netflix 同户验证怎么解决？电视不属于此家庭、临时验证码收不到的排查步骤</title>
+    <meta name="description" content="在家更新 Netflix 家庭与旅行临时观看分别怎么操作？排查电视、手机和电脑报错、15 分钟验证码过期、请求超限与收不到邮件。">
+    <meta name="robots" content="index, follow, max-image-preview:large">
+    <meta name="author" content="Streamhezu">
+    <link rel="canonical" href="https://streamhezu.github.io/netflix-household/">
+
+    <meta property="og:type" content="article">
+    <meta property="og:locale" content="zh_CN">
+    <meta property="og:site_name" content="Streamhezu">
+    <meta property="og:title" content="Netflix 同户验证怎么解决？电视不属于此家庭、临时验证码收不到的排查步骤">
+    <meta property="og:description" content="在家更新 Netflix 家庭与旅行临时观看分别怎么操作？排查电视、手机和电脑报错、15 分钟验证码过期、请求超限与收不到邮件。">
+    <meta property="og:url" content="https://streamhezu.github.io/netflix-household/">
+    <meta property="og:image" content="https://streamhezu.github.io/image/streaming-guide-og.png">
+    <meta property="og:image:alt" content="2026 流媒体合租指南：价格、优惠码与账号安全">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Netflix 同户验证怎么解决？电视不属于此家庭、临时验证码收不到的排查步骤">
+    <meta name="twitter:description" content="在家更新 Netflix 家庭与旅行临时观看分别怎么操作？排查电视、手机和电脑报错、15 分钟验证码过期、请求超限与收不到邮件。">
+    <meta name="twitter:image" content="https://streamhezu.github.io/image/streaming-guide-og.png">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BlogPosting",
+      "mainEntityOfPage": {"@type": "WebPage", "@id": "https://streamhezu.github.io/netflix-household/"},
+      "headline": "Netflix 同户验证怎么解决？电视不属于此家庭、临时验证码收不到的排查步骤",
+      "description": "在家更新 Netflix 家庭与旅行临时观看分别怎么操作？排查电视、手机和电脑报错、15 分钟验证码过期、请求超限与收不到邮件。",
+      "image": "https://streamhezu.github.io/image/streaming-guide-og.png",
+      "datePublished": "2026-12-27",
+      "dateModified": "2026-12-27T00:00:00+08:00",
+      "inLanguage": "zh-CN",
+      "author": {"@type": "Organization", "name": "Streamhezu", "url": "https://streamhezu.github.io/"},
+      "publisher": {"@type": "Organization", "name": "Streamhezu"}
+    }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/github-markdown-css/5.2.0/github-markdown-light.min.css">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background-color: #f6f8fa;
+            color: #24292f;
+            line-height: 1.6;
+            padding: 20px;
+            min-height: 100vh;
+        }
+        .markdown-body {
+            box-sizing: border-box;
+            min-width: 200px;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 45px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        @media (max-width: 767px) {
+            .markdown-body {
+                padding: 15px;
+            }
+        }
+        .page-footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 20px;
+            border-top: 1px solid #e1e4e8;
+            color: #6a737d;
+            font-size: 0.9em;
+        }
+        #readme-content {
+            min-height: 300px;
+        }
+        .disclosure {
+            padding: 12px 16px;
+            border-left: 4px solid #d0d7de;
+            background: #f6f8fa;
+        }
+
+        .guide-nav {display:flex;flex-wrap:wrap;gap:8px 18px;align-items:center;border-top:4px solid #08786b;padding:16px 0 20px;margin-bottom:24px;border-bottom:1px solid #dae4e3;font-size:14px}
+        .guide-nav a {color:#135955;font-weight:600}
+        .guide-nav a:last-child,#budget button {background:#075e56;color:white;padding:7px 12px;border:none;border-radius:6px;cursor:pointer}
+        #budget {background:#edf7f4;padding:20px;border-radius:12px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(210px,100%),1fr));gap:16px;margin-bottom:24px}
+        #budget input {width:100%;background:white;border:1px solid #86afa5;padding:10px;border-radius:6px;font-size:18px;margin-top:6px}
+        #budget output {grid-column:1/-1;color:#074c46;font-size:19px;font-weight:600}
+        #budget button {justify-self:start}
+    </style>
+</head>
+<body>
+    <main class="markdown-body">
+        <nav class="guide-nav" aria-label="选购指南"><a href="../">Streamhezu</a><a href="../netflix/">奈飞账号</a><a href="../disney/">Disney+</a><a href="../max/">HBO Max</a><a href="../spotify/">Spotify</a><a href="../youtube/">YouTube</a><a href="../coupons/">优惠码</a><a href="../budget/">订阅计算器</a></nav><article id="readme-content">
+        <!-- GENERATED:README:START -->
+<h1 id="netflix-同户验证怎么解决电视不属于此家庭临时验证码收不到的排查步骤">Netflix 同户验证怎么解决？电视不属于此家庭、临时验证码收不到的排查步骤</h1>
+<blockquote>
+<p>Streamhezu · 2026年12月27日核对官方帮助文档。菜单名称可能随设备和语言变化，具体截止时间请看账户通知。</p>
+</blockquote>
+<p>如果屏幕上写着 <strong>Your TV isn’t part of the Netflix Household for this account</strong>，先判断电视放在哪里。在自己长期居住的家里，核对常用网络和家庭设置。在酒店或短租房，优先找旅行选项。人在外地时更新主家庭，可能让留在家里的电视也遇到验证。</p>
+<h2 id="按屏幕提示选择下一步">按屏幕提示选择下一步</h2>
+<table>
+<thead>
+<tr>
+<th>当前情况</th>
+<th>先做什么</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>搬家或换宽带后，客厅电视突然不能看</td>
+<td><a href="#%E5%9C%A8%E5%AE%B6%E6%80%8E%E4%B9%88%E6%9B%B4%E6%96%B0-netflix-%E5%AE%B6%E5%BA%AD">在家中电视上更新 Netflix 家庭</a></td>
+</tr>
+<tr>
+<td>家里电视能看，手机或电脑提示设备不属于此家庭</td>
+<td><a href="#%E5%8F%AA%E6%9C%89%E6%89%8B%E6%9C%BA%E6%88%96%E7%94%B5%E8%84%91%E4%B8%8D%E8%83%BD%E7%9C%8B">核对手机与电视的网络</a></td>
+</tr>
+<tr>
+<td>出差、旅行或住酒店</td>
+<td><a href="#%E6%97%85%E8%A1%8C%E6%97%B6%E5%A6%82%E4%BD%95%E7%94%B3%E8%AF%B7%E4%B8%B4%E6%97%B6%E8%A7%82%E7%9C%8B">申请临时观看</a></td>
+</tr>
+<tr>
+<td>验证码没收到、过期或尝试次数用完</td>
+<td><a href="#%E6%94%B6%E4%B8%8D%E5%88%B0%E9%AA%8C%E8%AF%81%E7%A0%81%E6%88%96%E8%80%85%E8%BE%93%E5%85%A5%E5%90%8E%E6%8A%A5%E9%94%99">按错误提示处理</a></td>
+</tr>
+<tr>
+<td>提示同时使用人数过多、密码错误</td>
+<td><a href="#%E5%93%AA%E4%BA%9B%E6%8F%90%E7%A4%BA%E4%B8%8D%E7%94%A8%E6%9B%B4%E6%96%B0%E5%AE%B6%E5%BA%AD">先排除其他故障</a></td>
+</tr>
+</tbody></table>
+<h2 id="在家怎么更新-netflix-家庭">在家怎么更新 Netflix 家庭</h2>
+<p>Netflix 所说的家庭指主要观看地点使用同一互联网连接的一组设备。家里有两条宽带，或电视连着手机热点、平板连着家用路由器时，坐在同一个房间也可能使用不同的互联网连接。先确认电视连的是你准备长期使用的家庭网络。</p>
+<ol>
+<li>在家中电视或电视盒子上打开 Netflix，进入主页，按遥控器返回键打开菜单。Apple TV 可用菜单键。</li>
+<li>找到“获取帮助”（Get Help）或“设置”（Settings），选择“管理 Netflix 家庭”（Manage Netflix Household）。</li>
+<li>选择“更新 Netflix 家庭”（Update Netflix Household），再选发送邮件。若账号没有绑定邮箱，界面可能提供短信选项。</li>
+<li>账号持有人打开邮件，确认这次操作确实由本人发起，选择 Yes, This Was Me，再确认更新。<strong>这封邮件里的验证链接有效期是 15 分钟。</strong></li>
+<li>等电视刷新并收到确认邮件，再实际播放一段正片。若另一台设备仍报错，先核对它的网络，避免在两台电视之间反复改家庭。</li>
+</ol>
+<h3 id="电视没有管理家庭选项怎么办">电视没有管理家庭选项怎么办？</h3>
+<p>如果这台电视没有对应菜单，Netflix 建议换另一台支持该功能的电视设备操作。家中没有电视、平时只使用电脑或手机的用户，无需专门建立 Netflix 家庭。以下步骤可以直接从账户设备记录开始。</p>
+<h2 id="只有手机或电脑不能看">只有手机或电脑不能看</h2>
+<p>假设客厅电视能播，手机提示设备不属于此家庭。先确认手机没有在用移动数据或访客网络，把它接到电视所在的家庭 Wi-Fi，再打开 Netflix。电脑端刷新网页，手机端关闭并重新打开应用。</p>
+<p>若仍然失败，按上节从家中电视更新家庭，再重启应用或刷新网页。手边没有电视时，由账号持有人进入<a href="https://www.netflix.com/manageaccountaccess">管理访问权限和设备</a>，检查最近活跃的设备，退出确定不认识的设备，然后重试。不要为了测试先把全家的设备都退出。</p>
+<p><strong>验收方法</strong>：用原来报错的设备播放同一部影片。只有电视恢复而手机仍失败时，把两个设备的联网方式、报错原文分别记下来，交给官方支持。</p>
+<h2 id="旅行时如何申请临时观看">旅行时如何申请临时观看</h2>
+<p>在非儿童个人资料里，电视找 I’m Traveling，手机或电脑找 Watch Temporarily。按提示请求邮件，账号持有人在邮件中选择 Get Code，打开显示四位临时码的页面，再回到发起请求的设备输入。</p>
+<p>这里的四位码和前面的家庭更新链接用途不同。<strong>15 分钟是输入临时码的时限</strong>，无法据此推断验证后能看多少天。旅行结束后回到家，可让经常带出门的设备连上家庭 Wi-Fi，每月至少打开一次 Netflix 应用，减少下次出行遇到验证的机会。</p>
+<h3 id="酒店电视没有旅行按钮">酒店电视没有旅行按钮</h3>
+<p>先确认使用的是非儿童档案。如果这台电视之前出现过旅行按钮、现在消失，可能已达到该设备的临时码请求上限。不要把酒店网络设置成自家主要观看地点。使用公共电视后，离开前记得退出自己的账号。</p>
+<h2 id="收不到验证码或者输入后报错">收不到验证码或者输入后报错</h2>
+<table>
+<thead>
+<tr>
+<th>看到的现象</th>
+<th>对应操作</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>一直等短信，手机没有收到</td>
+<td>看屏幕写的是 Send Email 还是 Send Text。已绑定邮箱的账号先查账号邮箱、垃圾邮件和推广文件夹</td>
+</tr>
+<tr>
+<td>点开邮件只到 Netflix 首页</td>
+<td>临时码链接可能已过期，回原设备重新申请</td>
+</tr>
+<tr>
+<td>That code has expired</td>
+<td>从电视或原设备请求新码，在 15 分钟内完成输入</td>
+</tr>
+<tr>
+<td>That code didn’t work</td>
+<td>核对四位数字。若已经多次失败，先停止尝试</td>
+</tr>
+<tr>
+<td>You don’t have any more attempts</td>
+<td>多次输错后，官方说明该设备可能被锁定 24 小时，等待限制结束</td>
+</tr>
+<tr>
+<td>You can’t request any more codes today</td>
+<td>当天请求次数已达上限，按提示稍后再试。这和多次输错的限制不同</td>
+</tr>
+</tbody></table>
+<p>如果是第三方提供的车位，订单邮箱未必就是 Netflix 绑定邮箱。先请账号管理者确认谁能完成验证。若对方不能处理，保留订单里承诺的设备范围、到期日期和报错截图，按约定请求售后。不要向陌生人提供邮箱登录密码或转发完整验证链接。</p>
+<h2 id="哪些提示不用更新家庭">哪些提示不用更新家庭</h2>
+<p>“同时观看人数过多”先查其他正在播放的设备；“密码错误”先核对登录邮箱和凭据；“此地点无法使用该账号”需保留完整错误文字，交由官方按所在地与账户状态判断。仅凭“不能看”就改家庭，很难定位具体原因。</p>
+<p>向客服描述时可以写：“家中电视可以播放，同一家庭网络下的手机提示设备不属于家庭。昨天换过宽带，今天已在电视确认更新，手机重启后仍失败。”这几条信息能帮助客服判断问题出在哪台设备。</p>
+<h2 id="官方依据与延伸阅读">官方依据与延伸阅读</h2>
+<ul>
+<li><a href="https://help.netflix.com/en/node/127200">Netflix 电视或设备不属于当前家庭：旅行码、过期与请求限制</a></li>
+<li><a href="https://help.netflix.com/en/node/128339">Netflix 更新家庭的电视操作步骤</a></li>
+<li><a href="https://help.netflix.com/en/node/124925">Netflix 家庭的定义</a></li>
+<li><a href="../netflix/">奈飞账号交付与电视验收</a> · <a href="../netflix-prices/">官方额外成员与各区月费</a></li>
+</ul>
+
+        <!-- GENERATED:README:END -->
+        </article>
+
+        <div class="page-footer">
+            <p>本文由 Streamhezu 维护，最近更新于 2026年12月27日。</p>
+            <p><a href="https://github.com/streamhezu/streamhezu.github.io">查看项目与更新记录</a></p>
+        </div>
+    </main>
+</body>
+</html>
