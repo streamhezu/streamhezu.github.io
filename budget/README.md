@@ -37,6 +37,10 @@
 
 ## 算完再选套餐
 
+- [Netflix 各区会员价格](../netflix-prices/)
+- [Spotify 各区会员价格](../spotify-prices/)
+- [YouTube Premium 各区会员价格](../youtube-prices/)
+
 先看 [奈飞五家平台对比](../)，把同一类产品的结算金额填回来。如果主要为了听歌，先对照 [Spotify 老账号](../spotify/) 和 [YouTube Premium 使用场景](../youtube/)，看看两份订阅是否都用得上。
 
 本文链接的选购指南包含联盟推广，购买后作者可能获得佣金。计算结果仅比较支出，不代表对商家履约的保证。

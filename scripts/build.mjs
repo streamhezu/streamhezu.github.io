@@ -18,6 +18,9 @@ const slugify = (value) => value
   .replace(/[^\p{L}\p{N}\-_]/gu, '');
 
 const pages = [
+  {"dir": "netflix-prices", "title": "Netflix 各区价格对比：奈飞会员一个月多少钱，标准版和高级版怎么选？", "description": "核对美、英、日、港、台、印度与土耳其的奈飞官方月费，比较含广告、标准、高级和额外成员的费用，附电视端购买步骤。", "url": "https://streamhezu.github.io/netflix-prices/", "published": "2026-12-27", "prices": true},
+  {"dir": "spotify-prices", "title": "Spotify 各区价格对比：美区、日区、港区、台区和印度区 Premium 怎么买？", "description": "比较 Spotify 六地 Premium 个人、学生、Duo 与家庭组月费，算清美区拼车成本和印度区年付、试用续费差额。", "url": "https://streamhezu.github.io/spotify-prices/", "published": "2026-12-27", "prices": true},
+  {"dir": "youtube-prices", "title": "YouTube Premium 各区价格：网页与 iPhone 订阅、家庭会员和双人方案怎么选？", "description": "对照 YouTube Premium 美日台网页报价与六地 iPhone 内购列价，计算双人和家庭组费用，说明购买、换渠道和续费流程。", "url": "https://streamhezu.github.io/youtube-prices/", "published": "2026-12-27", "prices": true},
   {"dir": "yinhe", "title": "银河录像局靠谱吗？优惠码、Netflix 子账户与 Spotify 价格评测", "description": "Netflix 季付与年付相差多少？比较银河录像局优惠码 yinhesale、Disney+ 共享和独享价格、Spotify 个人方案及售后条件。", "url": "https://streamhezu.github.io/yinhe/", "published": "2026-12-27"},
   {"dir": "naifei-shop", "title": "奈飞小铺优惠码与账号评测：Netflix 独享能用多久？小铺 Max 合租怎么选？", "description": "核对奈飞小铺优惠码 nfxpsale、官网跳转、Netflix 独享号可用期限、Max 家庭车和 Spotify 两年套餐，附旧订单排查。", "url": "https://streamhezu.github.io/naifei-shop/", "published": "2026-12-27"},
   {"dir": "goingbus", "title": "环球巴士优惠码与 GoingBus 评测：新入口、Netflix 拼车价格和首单续费", "description": "环球巴士跳转 GoingBus 后怎么查订单？比较 bussale 首单优惠、Netflix 五人方案、Disney+ 和 YouTube 续费成本。", "url": "https://streamhezu.github.io/goingbus/", "published": "2026-12-27"},
@@ -101,8 +104,8 @@ for (const page of pages) {
   const prefix = page.dir === '.' ? './' : '../';
   const links = {'':'Streamhezu','netflix/':'奈飞账号','disney/':'Disney+','max/':'HBO Max','spotify/':'Spotify','youtube/':'YouTube','coupons/':'优惠码','budget/':'订阅计算器'};
   const nav = Object.entries(links).map(([path,label])=>`<a href="${prefix}${path}">${label}</a>`).join('');
-  const modified = page.dir === 'budget' ? '2026-12-20' : '2026-12-27';
-  const output = setMetadata(template, page)
+  const modified = '2026-12-27';
+  const output = setMetadata(page.prices ? template.replace(/^[ \t]+$/gm, '') : template, page)
     .replace(/"dateModified": "[^"]+"/, `"dateModified": "${modified}T00:00:00+08:00"`)
     .replace(/最近更新于 2026年12月\d+日/, '最近更新于 2026年12月'+modified.slice(-2)+'日')
     .replace(/"datePublished": "[^"]+"/, value=>page.dir==='.'?value:`"datePublished": "${page.published ?? '2026-12-20'}"`)
@@ -112,7 +115,8 @@ for (const page of pages) {
     new RegExp(`${start}[\\s\\S]*?${end}`),
     `${start}\n${rendered}\n${end}`,
   );
-  await writeFile(outputPath, page.dir==='budget' ? output.replace(/"datePublished": "[^"]+"/, '"datePublished": "2026-12-20"').replace('</body>', '<script src="./calc.js"></script></body>') : output);
+  const script = page.prices ? '../prices.js' : page.dir === 'budget' ? './calc.js' : null;
+  await writeFile(outputPath, script ? output.replace('</body>', `<script src="${script}"></script></body>`) : output);
 }
 
 console.log(`Rendered ${pages.length} README files into static HTML`);

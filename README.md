@@ -281,6 +281,10 @@ Netflix 的限制重点是同时播放和下载设备数量，而非简单的“
 
 ## 延伸阅读
 
+- [Netflix 各区会员价格](netflix-prices/)
+- [Spotify 各区会员价格](spotify-prices/)
+- [YouTube Premium 各区会员价格](youtube-prices/)
+
 - [Netflix 账号购买、独享与合租怎么选](netflix/)
 - [Disney+ 合租平台与优惠码指南](disney/)
 - [Max/HBO Max 合租与字幕避坑](max/)
