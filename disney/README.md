@@ -1,6 +1,6 @@
 # Disney+ 合租与迪士尼拼车：账号购买、价格和电视端选购
 
-> 作者/维护：Streamhezu ｜ 最近更新：2026年12月20日 ｜ 阅读约需 12 分钟
+> 作者/维护：Streamhezu ｜ 最近更新：2026年12月27日 ｜ 阅读约需 12 分钟
 
 很多人第一次找 **Disney+ 合租账号**，脑子里只有一个很简单的问题：“哪里买更便宜？”真正下单时才会发现，价格反而是最好比较的一项。账号属于哪个地区、有没有 Star 内容、目标影片是否带中文字幕、电视端能不能正常播放，这些细节才最容易决定一次购买到底值不值。
 
@@ -85,7 +85,7 @@ Disney+ 官方目前允许一个订阅建立最多 7 个 Profile，并提供儿�
 
 | 平台 | NetflixHz 优惠码 | 适合比较的需求 | 推广入口 |
 |---|---|---|---|
-| 星际放映厅 | `netflixhz` | 自动交付、综合流媒体商品 | [查看 Disney+ 库存](https://www.naifeistation.com/i/8S53WM) |
+| 星际放映厅 | `netflixhz` | 自动交付、综合流媒体商品 | [入口暂未连通](../naifeistation/) |
 | 奈飞小铺 | `nfxpsale` | 长期套餐、老牌平台 | [查看 Disney+ 套餐](https://ihezu.fans/AzhdSP) |
 | 环球巴士 | `bussale` | 品类较多、首单比价 | [查看 Disney+ 套餐](https://universalbus.cn/?s=bussale) |
 | 银河录像局 | `yinhesale` | 一站式影音与数字服务 | [查看 Disney+ 套餐](https://nf.video/yinhe/web?sharedId=55273) |
@@ -98,7 +98,7 @@ Disney+ 官方目前允许一个订阅建立最多 7 个 Profile，并提供儿�
 
 星际放映厅同时提供 Netflix、Disney+、Max、Spotify 和 YouTube 等服务，比较适合已经在同一平台购买其他订阅、希望统一查看订单的人。面对它的 Disney+ 商品，我会优先找四个字段：账号区、套餐期限、Profile 分配方式，以及发生家庭验证后的处理规则。页面没有写清楚时，先截图询问客服，比付款后再争论更省事。
 
-**优惠码：`netflixhz`** ｜ [通过 NetflixHz 入口查看](https://www.naifeistation.com/i/8S53WM)
+**优惠码：`netflixhz`** ｜ [入口暂未连通](../naifeistation/)
 
 ### 2. 奈飞小铺
 
@@ -220,6 +220,12 @@ Disney+ 支持 Profile PIN，但共享账号中的修改权限可能由车主或
 只能说在同一个 Profile 持续存在时通常会保留。第三方换号、重建 Profile 或账号到期后，观看历史和收藏可能无法迁移，所以不要把合租 Profile 当成永久个人资料库。
 
 ## 相关阅读
+
+- [银河录像局评测 · 季付和年付的成本分界](../yinhe/)
+- [奈飞小铺评测 · 独享号期限与 Max 家庭车](../naifei-shop/)
+- [环球巴士评测 · GoingBus 旧订单和首单优惠](../goingbus/)
+- [4K 奈飞评测 · 三档车位与续费临界价](../4knaifei/)
+- [星际放映厅评测 · 入口状态与旧订单处理](../naifeistation/)
 
 - [Netflix 账号购买与会员订阅指南](../netflix/)
 - [Max/HBO Max 合租指南](../max/)

@@ -1,6 +1,6 @@
 # Netflix 账号购买与奈飞会员订阅：独享账号、合租车位怎么选
 
-> 作者/维护：Streamhezu ｜ 最近更新：2026年12月20日 ｜ 阅读约需 13 分钟
+> 作者/维护：Streamhezu ｜ 最近更新：2026年12月27日 ｜ 阅读约需 13 分钟
 
 搜索 **Netflix 账号怎么买** 时，你大概率会看到“独享”“合租”“全球号”“高级车位”等一串看起来差不多的词。它们真正的差别不是名字好不好听，而是谁控制邮箱和密码、你拿到的是整个账号还是一个 Profile，以及账号遇到 Household 验证时谁来处理。
 
@@ -99,7 +99,7 @@
 
 | 平台 | NetflixHz 优惠码 | 适合比较的产品 | 推广入口 |
 |---|---|---|---|
-| 星际放映厅 | `netflixhz` | 合租车位、长期套餐 | [查看 Netflix 商品](https://www.naifeistation.com/i/8S53WM) |
+| 星际放映厅 | `netflixhz` | 合租车位、长期套餐 | [入口暂未连通](../naifeistation/) |
 | 奈飞小铺 | `nfxpsale` | 独享账号、长期服务 | [查看 Netflix 商品](https://ihezu.fans/AzhdSP) |
 | 环球巴士 | `bussale` | 不同周期和综合品类 | [查看 Netflix 商品](https://universalbus.cn/?s=bussale) |
 | 银河录像局 | `yinhesale` | 合租套餐与数字服务 | [查看 Netflix 商品](https://nf.video/yinhe/web?sharedId=55273) |
@@ -235,6 +235,12 @@ Netflix 套餐因地区不同而变化。官方帮助中心的常见核心区别
 Netflix 支持 Profile Lock，但合租平台可能限制用户修改账户级设置。下单前先确认规则，不要为了设置 PIN 改动主账号或影响其他用户。
 
 ## 相关阅读
+
+- [银河录像局评测 · 季付和年付的成本分界](../yinhe/)
+- [奈飞小铺评测 · 独享号期限与 Max 家庭车](../naifei-shop/)
+- [环球巴士评测 · GoingBus 旧订单和首单优惠](../goingbus/)
+- [4K 奈飞评测 · 三档车位与续费临界价](../4knaifei/)
+- [星际放映厅评测 · 入口状态与旧订单处理](../naifeistation/)
 
 - [Netflix 合租平台价格与避坑总对比](../)
 - [Disney+ 合租指南](../disney/)

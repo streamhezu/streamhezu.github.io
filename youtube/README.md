@@ -1,6 +1,6 @@
 # YouTube Premium 合租与拼车：家庭会员、个人版和续费
 
-> 作者/维护：Streamhezu ｜ 最近更新：2026年12月20日 ｜ 阅读约需 12 分钟
+> 作者/维护：Streamhezu ｜ 最近更新：2026年12月27日 ｜ 阅读约需 12 分钟
 
 很多 YouTube 用户并不是被某一部独家内容打动，而是在第无数次被广告打断、锁屏后音频停止，或者通勤路上没有网络时，突然觉得 Premium 可能值得。它提升的是每天都能感受到的小体验，也因此特别容易让人为了低价忽略 Google 账号安全。
 
@@ -105,7 +105,7 @@ YouTube Premium 的核心权益包括：
 
 | 平台 | NetflixHz 优惠码 | 适合比较的产品 | 推广入口 |
 |---|---|---|---|
-| 星际放映厅 | `netflixhz` | YouTube Premium 家庭组 | [查看 YouTube 商品](https://www.naifeistation.com/i/8S53WM) |
+| 星际放映厅 | `netflixhz` | YouTube Premium 家庭组 | [入口暂未连通](../naifeistation/) |
 | 奈飞小铺 | `nfxpsale` | 个人版或长期套餐 | [查看 YouTube 商品](https://ihezu.fans/AzhdSP) |
 | 环球巴士 | `bussale` | 综合品类、首单比价 | [查看 YouTube 商品](https://universalbus.cn/?s=bussale) |
 | 银河录像局 | `yinhesale` | 家庭组与个人方案比价 | [查看 YouTube 商品](https://nf.video/yinhe/web?sharedId=55273) |
@@ -243,6 +243,12 @@ Google 账号通常还连接 Gmail、照片、云端硬盘、日历和其他网�
 它能减少主账号暴露的基本资料，但也会把观看历史、订阅和 YouTube Music 推荐拆到另一个账号。是否值得取决于你的使用习惯；无论大小号，都不要向商家提供验证码或恢复凭据。
 
 ## 相关阅读
+
+- [银河录像局评测 · 季付和年付的成本分界](../yinhe/)
+- [奈飞小铺评测 · 独享号期限与 Max 家庭车](../naifei-shop/)
+- [环球巴士评测 · GoingBus 旧订单和首单优惠](../goingbus/)
+- [4K 奈飞评测 · 三档车位与续费临界价](../4knaifei/)
+- [星际放映厅评测 · 入口状态与旧订单处理](../naifeistation/)
 
 - [Netflix 账号购买与会员订阅指南](../netflix/)
 - [Disney+ 合租指南](../disney/)

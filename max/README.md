@@ -1,6 +1,6 @@
 # HBO Max 合租与 HBO 拼车：会员价格、中文字幕和账号版本
 
-> 作者/维护：Streamhezu ｜ 最近更新：2026年12月20日 ｜ 阅读约需 12 分钟
+> 作者/维护：Streamhezu ｜ 最近更新：2026年12月27日 ｜ 阅读约需 12 分钟
 
 Max 是五篇指南里最需要“先看清商品名、再谈价格”的一个。有人为了《最后生还者》或一部 HBO 新剧买了会员，登录后才发现自己拿到的是另一个地区的 HBO GO；也有人冲着 4K 下单，却发现套餐、片源或设备根本不支持。
 
@@ -91,7 +91,7 @@ NetflixHz 站内公开的联盟体系如下。由于 Max/HBO 商品相对小众�
 
 | 平台 | NetflixHz 优惠码 | 购买前重点确认 | 推广入口 |
 |---|---|---|---|
-| 星际放映厅 | `netflixhz` | 是 Max 还是 HBO GO、账号地区 | [查看 Max/HBO 库存](https://www.naifeistation.com/i/8S53WM) |
+| 星际放映厅 | `netflixhz` | 是 Max 还是 HBO GO、账号地区 | [入口暂未连通](../naifeistation/) |
 | 奈飞小铺 | `nfxpsale` | 商品版本、套餐期限、字幕 | [查看 HBO 商品](https://ihezu.fans/AzhdSP) |
 | 环球巴士 | `bussale` | 首单优惠、地区与设备 | [查看 Max/HBO 商品](https://universalbus.cn/?s=bussale) |
 | 银河录像局 | `yinhesale` | Max/HBO GO 分类与售后 | [查看 Max/HBO 商品](https://nf.video/yinhe/web?sharedId=55273) |
@@ -234,6 +234,12 @@ Max 更适合偏爱 HBO、华纳、DC 和 Discovery 内容的用户；Netflix �
 通常无法保证。若平台用新账号或新 Profile 替换原服务，收藏、进度和推荐可能不能迁移。很在意长期资料的人，更适合使用自己控制的官方账号。
 
 ## 相关阅读
+
+- [银河录像局评测 · 季付和年付的成本分界](../yinhe/)
+- [奈飞小铺评测 · 独享号期限与 Max 家庭车](../naifei-shop/)
+- [环球巴士评测 · GoingBus 旧订单和首单优惠](../goingbus/)
+- [4K 奈飞评测 · 三档车位与续费临界价](../4knaifei/)
+- [星际放映厅评测 · 入口状态与旧订单处理](../naifeistation/)
 
 - [Netflix 账号购买与会员订阅指南](../netflix/)
 - [Disney+ 合租指南](../disney/)

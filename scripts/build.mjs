@@ -18,6 +18,11 @@ const slugify = (value) => value
   .replace(/[^\p{L}\p{N}\-_]/gu, '');
 
 const pages = [
+  {"dir": "yinhe", "title": "银河录像局靠谱吗？优惠码、Netflix 子账户与 Spotify 价格评测", "description": "Netflix 季付与年付相差多少？比较银河录像局优惠码 yinhesale、Disney+ 共享和独享价格、Spotify 个人方案及售后条件。", "url": "https://streamhezu.github.io/yinhe/", "published": "2026-12-27"},
+  {"dir": "naifei-shop", "title": "奈飞小铺优惠码与账号评测：Netflix 独享能用多久？小铺 Max 合租怎么选？", "description": "核对奈飞小铺优惠码 nfxpsale、官网跳转、Netflix 独享号可用期限、Max 家庭车和 Spotify 两年套餐，附旧订单排查。", "url": "https://streamhezu.github.io/naifei-shop/", "published": "2026-12-27"},
+  {"dir": "goingbus", "title": "环球巴士优惠码与 GoingBus 评测：新入口、Netflix 拼车价格和首单续费", "description": "环球巴士跳转 GoingBus 后怎么查订单？比较 bussale 首单优惠、Netflix 五人方案、Disney+ 和 YouTube 续费成本。", "url": "https://streamhezu.github.io/goingbus/", "published": "2026-12-27"},
+  {"dir": "4knaifei", "title": "4K奈飞优惠码与价格评测：Netflix 优惠车、稳定共享和独享怎么选？", "description": "比较 4K 奈飞 Netflix 优惠车、稳定共享与独享的页面标价和活动展示金额，计算续费临界价，核对 netflixhz 优惠码。", "url": "https://streamhezu.github.io/4knaifei/", "published": "2026-12-27"},
+  {"dir": "naifeistation", "title": "星际放映厅靠谱吗？优惠码、官网打不开与 Netflix 旧订单处理指南", "description": "星际放映厅官网打不开时如何查旧订单、区分服务故障和登录异常？整理历史优惠码及剩余服务期的沟通方法。", "url": "https://streamhezu.github.io/naifeistation/", "published": "2026-12-27"},
   {dir:'coupons', title:'奈飞小铺、银河录像局、环球巴士优惠码与五家平台比价', description:'查询奈飞小铺、银河录像局、环球巴士、星际放映厅和 4K 奈飞历史优惠码，比较首单与续费成本，排查优惠码无效的原因。', url:'https://streamhezu.github.io/coupons/'},
 
   {dir:'budget', title:'流媒体会员月付还是年付？订阅费用计算器', description:'输入首月、续费、年卡金额和观看月数，比较实付总额，计算从第几个月开始年付划算。', url:'https://streamhezu.github.io/budget/'},
@@ -96,8 +101,11 @@ for (const page of pages) {
   const prefix = page.dir === '.' ? './' : '../';
   const links = {'':'Streamhezu','netflix/':'奈飞账号','disney/':'Disney+','max/':'HBO Max','spotify/':'Spotify','youtube/':'YouTube','coupons/':'优惠码','budget/':'订阅计算器'};
   const nav = Object.entries(links).map(([path,label])=>`<a href="${prefix}${path}">${label}</a>`).join('');
+  const modified = page.dir === 'budget' ? '2026-12-20' : '2026-12-27';
   const output = setMetadata(template, page)
-    .replace(/"datePublished": "[^"]+"/, value=>page.dir==='.'?value:'"datePublished": "2026-12-20"')
+    .replace(/"dateModified": "[^"]+"/, `"dateModified": "${modified}T00:00:00+08:00"`)
+    .replace(/最近更新于 2026年12月\d+日/, '最近更新于 2026年12月'+modified.slice(-2)+'日')
+    .replace(/"datePublished": "[^"]+"/, value=>page.dir==='.'?value:`"datePublished": "${page.published ?? '2026-12-20'}"`)
     .replace(/<nav class="guide-nav".*?<\/nav>/g,'')
     .replace('<article id=', `<nav class="guide-nav" aria-label="选购指南">${nav}</nav><article id=`)
     .replace(

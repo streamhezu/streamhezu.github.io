@@ -1,6 +1,6 @@
 # Spotify 合租与拼车平台：Premium 家庭组、地区和续费
 
-> 作者/维护：Streamhezu ｜ 最近更新：2026年12月20日 ｜ 阅读约需 12 分钟
+> 作者/维护：Streamhezu ｜ 最近更新：2026年12月27日 ｜ 阅读约需 12 分钟
 
 视频会员换号，损失的可能只是一段观看进度；Spotify 换掉一个用了很久的账号，丢的却可能是歌单、关注、每日推荐和多年养成的收听习惯。因此，选择 **Spotify 合租、Spotify 家庭组或 Spotify Premium 拼车** 时，我最在意的不是商家送一个什么账号，而是能不能继续使用自己的账号。
 
@@ -85,7 +85,7 @@ Spotify Premium 的主要价值是音乐播放无广告、按需切歌、离线�
 
 | 平台 | NetflixHz 优惠码 | 适合比较的需求 | 推广入口 |
 |---|---|---|---|
-| 星际放映厅 | `netflixhz` | 自动交付、综合订阅商城 | [查看 Spotify 商品](https://www.naifeistation.com/i/8S53WM) |
+| 星际放映厅 | `netflixhz` | 自动交付、综合订阅商城 | [入口暂未连通](../naifeistation/) |
 | 奈飞小铺 | `nfxpsale` | 长期家庭组套餐 | [查看 Spotify 商品](https://ihezu.fans/AzhdSP) |
 | 环球巴士 | `bussale` | 多地区和首单比价 | [查看 Spotify 商品](https://universalbus.cn/?s=bussale) |
 | 银河录像局 | `yinhesale` | 多种流媒体统一购买 | [查看 Spotify 商品](https://nf.video/yinhe/web?sharedId=55273) |
@@ -229,6 +229,12 @@ Spotify 可能要求重新验证地址；若验证失败或错过期限，成员
 各成员的账号和推荐彼此独立，管理员不会因此直接看到完整私人收听历史。不过家庭方案会共享部分基本成员信息，仍应使用自己信任并符合规则的家庭方案。
 
 ## 相关阅读
+
+- [银河录像局评测 · 季付和年付的成本分界](../yinhe/)
+- [奈飞小铺评测 · 独享号期限与 Max 家庭车](../naifei-shop/)
+- [环球巴士评测 · GoingBus 旧订单和首单优惠](../goingbus/)
+- [4K 奈飞评测 · 三档车位与续费临界价](../4knaifei/)
+- [星际放映厅评测 · 入口状态与旧订单处理](../naifeistation/)
 
 - [Netflix 账号购买与会员订阅指南](../netflix/)
 - [Disney+ 合租指南](../disney/)
