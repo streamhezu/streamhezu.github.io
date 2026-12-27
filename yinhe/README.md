@@ -53,4 +53,8 @@ Disney+ 两档相差 801 元，Max 两档相差 1,011 元。对只想自己看�
 
 ## 继续比价
 
+- [银河录像局和环球巴士哪个好？](../yinhe-vs-goingbus/)
+- [奈飞小铺和银河录像局哪个好？](../naifei-shop-vs-yinhe/)
+- [Netflix 合租平台哪家便宜？按月数算总价](../netflix-compare/)
+
 [五家平台优惠码对照](../coupons/) · [Netflix 合租指南](../) · [月付与年付计算器](../budget/)

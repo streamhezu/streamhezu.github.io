@@ -240,6 +240,9 @@ Netflix 支持 Profile Lock，但合租平台可能限制用户修改账户级�
 
 ## 相关阅读
 
+- [Netflix 合租平台哪家便宜？按月数算总价](../netflix-compare/)
+- [奈飞小铺和银河录像局哪个好？](../naifei-shop-vs-yinhe/)
+
 - [银河录像局评测 · 季付和年付的成本分界](../yinhe/)
 - [奈飞小铺评测 · 独享号期限与 Max 家庭车](../naifei-shop/)
 - [环球巴士评测 · GoingBus 旧订单和首单优惠](../goingbus/)

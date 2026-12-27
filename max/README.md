@@ -235,6 +235,8 @@ Max 更适合偏爱 HBO、华纳、DC 和 Discovery 内容的用户；Netflix �
 
 ## 相关阅读
 
+- [奈飞小铺和银河录像局哪个好？](../naifei-shop-vs-yinhe/)
+
 - [银河录像局评测 · 季付和年付的成本分界](../yinhe/)
 - [奈飞小铺评测 · 独享号期限与 Max 家庭车](../naifei-shop/)
 - [环球巴士评测 · GoingBus 旧订单和首单优惠](../goingbus/)

@@ -18,6 +18,9 @@ const slugify = (value) => value
   .replace(/[^\p{L}\p{N}\-_]/gu, '');
 
 const pages = [
+  {"dir": "netflix-compare", "title": "Netflix 合租平台哪家便宜？奈飞拼车月付、季付、年付和保障费用对比", "description": "比较 4K 奈飞、环球巴士、银河录像局等平台的 Netflix 月付、季付和年付，按观看月数计算含保障及基础订单成本。", "url": "https://streamhezu.github.io/netflix-compare/", "published": "2026-12-27"},
+  {"dir": "yinhe-vs-goingbus", "title": "银河录像局和环球巴士哪个好？Netflix 合租价格、售后保障与电视端对比", "description": "银河录像局与 GoingBus 的 Netflix 年费只差 11.12 元，升级保障后怎么算？对照电视端、换号条款、Disney+ 与 Spotify 商品。", "url": "https://streamhezu.github.io/yinhe-vs-goingbus/", "published": "2026-12-27"},
+  {"dir": "naifei-shop-vs-yinhe", "title": "奈飞小铺和银河录像局哪个好？Netflix 独享号、Max 合租车与原号续费对比", "description": "用六周追剧、同价 Max 家庭车、Disney+ 与 Spotify 原号续费场景，比较奈飞小铺独享号和银河录像局子账号的期限与售后。", "url": "https://streamhezu.github.io/naifei-shop-vs-yinhe/", "published": "2026-12-27"},
   {"dir": "netflix-household", "title": "Netflix 同户验证怎么解决？电视不属于此家庭、临时验证码收不到的排查步骤", "description": "在家更新 Netflix 家庭与旅行临时观看分别怎么操作？排查电视、手机和电脑报错、15 分钟验证码过期、请求超限与收不到邮件。", "url": "https://streamhezu.github.io/netflix-household/", "published": "2026-12-27"},
   {"dir": "spotify-family-help", "title": "Spotify 家庭组加入失败怎么办？邀请失效、地址验证、扫码和掉回 Free 的处理方法", "description": "按邀请失效、住址不匹配、二维码过期与 Premium 变 Free 分步排查 Spotify 家庭组问题，区分七天核验期限和十二个月换组限制。", "url": "https://streamhezu.github.io/spotify-family-help/", "published": "2026-12-27"},
   {"dir": "youtube-family-help", "title": "YouTube Premium 家庭成员资格暂停怎么办？同住验证、地区不符和已入组无会员", "description": "油管家庭组收到暂停通知、已入组却没有 Premium 怎么办？按成员与管理员身份检查同住验证、付款地区、订阅状态与换组限制。", "url": "https://streamhezu.github.io/youtube-family-help/", "published": "2026-12-27"},
@@ -108,7 +111,7 @@ for (const page of pages) {
   const links = {'':'Streamhezu','netflix/':'奈飞账号','disney/':'Disney+','max/':'HBO Max','spotify/':'Spotify','youtube/':'YouTube','coupons/':'优惠码','budget/':'订阅计算器'};
   const nav = Object.entries(links).map(([path,label])=>`<a href="${prefix}${path}">${label}</a>`).join('');
   const modified = '2026-12-27';
-  const output = setMetadata((page.prices || page.dir.endsWith("-help") || page.dir === "netflix-household") ? template.replace(/^[ \t]+$/gm, '') : template, page)
+  const output = setMetadata((page.prices || page.dir.endsWith("-help") || page.dir === "netflix-household" || page.dir.includes("-vs-") || page.dir === "netflix-compare") ? template.replace(/^[ \t]+$/gm, '') : template, page)
     .replace(/"dateModified": "[^"]+"/, `"dateModified": "${modified}T00:00:00+08:00"`)
     .replace(/最近更新于 2026年12月\d+日/, '最近更新于 2026年12月'+modified.slice(-2)+'日')
     .replace(/"datePublished": "[^"]+"/, value=>page.dir==='.'?value:`"datePublished": "${page.published ?? '2026-12-20'}"`)
@@ -118,7 +121,7 @@ for (const page of pages) {
     new RegExp(`${start}[\\s\\S]*?${end}`),
     `${start}\n${rendered}\n${end}`,
   );
-  const script = page.prices ? '../prices.js' : page.dir === 'budget' ? './calc.js' : null;
+  const script = page.dir === 'netflix-compare' ? './cost.js' : page.prices ? '../prices.js' : page.dir === 'budget' ? './calc.js' : null;
   await writeFile(outputPath, script ? output.replace('</body>', `<script src="${script}"></script></body>`) : output);
 }
 
